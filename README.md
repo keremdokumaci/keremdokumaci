@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Kerem</h1>
-<p align="center"><i>Backend & DevOps engineer working on AI systems</i></p>
+<p align="center"><i>Backend engineer working on AI systems</i></p>
 
 ---
 
@@ -13,6 +13,7 @@ production workloads.
 ### What I'm into
 - Distributed systems & software architecture
 - Scalability and reliability at the edges
+- DevOps, infrastructure, and platform tooling
 - Agentic systems, multi-agent orchestration, LLM tool use
 - Shipping AI agents to production
 
